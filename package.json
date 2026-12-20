@@ -11,7 +11,7 @@
   "author": "Salah-Eddine CHERIFI",
   "license": "ISC",
   "engines": {
-    "node": ">=24"
+    "node": ">=20.19"
   },
   "dependencies": {
     "@types/node": "^24.19.4",
